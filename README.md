@@ -23,6 +23,5 @@ CS Graduate Student @ **Huazhong University of Science and Technology (HUST)**, 
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anchoringpoint&theme=transparent" height="175" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anchoringpoint&theme=transparent" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anchoringpoint&theme=transparent" width="66%" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anchoringpoint&theme=transparent" width="32%" />
 </p>
