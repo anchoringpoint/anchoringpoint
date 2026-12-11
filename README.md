@@ -14,15 +14,15 @@ CS Graduate Student @ **Huazhong University of Science and Technology (HUST)**, 
 
 ### 🏗️ Open Source & Projects
 
-- **[kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake)** — Contributed fixes for CUDA stream error recovery in Transfer Engine (TENT) and out-of-bounds validation / state atomicity in Mooncake EP (`#6123`, `#6181`, `#6190`).
-- **[Catfriend1/syncthing-android](https://github.com/Catfriend1/syncthing-android)** — Contributed a pull request (`#472`) adding customizable battery threshold support.
-- **AI Workflow & Productivity Tools** — Built [VideoCaptioner-Links](https://github.com/anchoringpoint/VideoCaptioner-Links), [gemini-quota-monitor](https://github.com/anchoringpoint/gemini-quota-monitor), [ai-prompt-atom-combiner](https://github.com/anchoringpoint/ai-prompt-atom-combiner), and [Paste-AI-Notes-into-Obsidian-Markdown-Cleanup-Hotkey](https://github.com/anchoringpoint/Paste-AI-Notes-into-Obsidian-Markdown-Cleanup-Hotkey) for subtitle extraction, quota tracking, prompt composition, and Obsidian Markdown cleanup.
+- Contributed to **[kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake)** with fixes for CUDA stream error recovery in Transfer Engine (TENT) and out-of-bounds validation / state atomicity in Mooncake EP (`#6123`, `#6181`, `#6190`).
+- Contributed to **[Catfriend1/syncthing-android](https://github.com/Catfriend1/syncthing-android)** (`#472`) by adding customizable battery threshold support.
+- Built **AI Workflow & Productivity Tools** including [VideoCaptioner-Links](https://github.com/anchoringpoint/VideoCaptioner-Links), [gemini-quota-monitor](https://github.com/anchoringpoint/gemini-quota-monitor), [ai-prompt-atom-combiner](https://github.com/anchoringpoint/ai-prompt-atom-combiner), and [Paste-AI-Notes-into-Obsidian-Markdown-Cleanup-Hotkey](https://github.com/anchoringpoint/Paste-AI-Notes-into-Obsidian-Markdown-Cleanup-Hotkey) for subtitle extraction, quota tracking, prompt composition, and Obsidian Markdown cleanup.
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=anchoringpoint&show_icons=true&theme=transparent&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anchoringpoint&layout=compact&theme=transparent&hide_border=true" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anchoringpoint&theme=transparent" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anchoringpoint&theme=transparent" height="175" />
 </p>
