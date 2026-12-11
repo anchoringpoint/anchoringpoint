@@ -1,4 +1,7 @@
-### Hi there, I'm Zhicheng Wang (anchoringpoint) 👋
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&vCenter=true&width=650&lines=Hi+there%2C+I'm+Zhicheng+Wang+(anchoringpoint)+%F0%9F%91%8B;LLM+Architecture+%26+LLM+Infrastructure;Contributor+%40kvcache-ai%2FMooncake)](https://git.io/typing-svg)
+
+![Profile Views](https://komarev.com/ghpvc/?username=anchoringpoint&color=blue&style=flat-square)
+[![GitHub](https://img.shields.io/badge/GitHub-anchoringpoint-181717?style=flat-square&logo=github)](https://github.com/anchoringpoint)
 
 CS Graduate Student @ **Huazhong University of Science and Technology (HUST)**, focusing on **LLM Architecture** and **LLM Infrastructure**.
 
@@ -17,7 +20,9 @@ CS Graduate Student @ **Huazhong University of Science and Technology (HUST)**, 
 
 ---
 
-### 📫 Reach Me
+### 📊 GitHub Stats
 
-- **GitHub:** [@anchoringpoint](https://github.com/anchoringpoint)
-- **Greasy Fork:** [anchoringpoint](https://greasyfork.org/users) *(replace with your profile link)*
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=anchoringpoint&show_icons=true&theme=transparent&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anchoringpoint&layout=compact&theme=transparent&hide_border=true" height="165" />
+</p>
